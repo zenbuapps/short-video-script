@@ -1,0 +1,146 @@
+{
+ "title": "兩人爭吵",
+ "demo": true,
+ "opening": "argument",
+ "preview": true,
+ "model": {
+  "name": "Seedance 2.5",
+  "id": "seedance_2_5",
+  "min_seconds": 4,
+  "whole_seconds": true
+ },
+ "conclusion": {
+  "status": "open",
+  "note": "三個方向給使用者選，還沒定"
+ },
+ "elements": {
+  "MING": {
+   "type": "person",
+   "name": "阿明，合夥人",
+   "desc": "a Taiwanese man in his late thirties, medium build, short neat black hair, clean-shaven, wearing a faded denim shirt with rolled sleeves and a dark green bib apron.",
+   "zh": "三十多歲的台灣男性，中等身材，短黑髮，沒有鬍子。洗舊的牛仔襯衫捲起袖子，深綠圍裙。"
+  },
+  "YUN": {
+   "type": "person",
+   "name": "小芸，合夥人",
+   "desc": "a Taiwanese woman in her late thirties, medium build, shoulder-length black hair tied back loosely, wearing a cream knit top and a dark green bib apron.",
+   "zh": "三十多歲的台灣女性，中等身材，及肩黑髮鬆鬆綁在後面。米色針織上衣，深綠圍裙。"
+  },
+  "PHONE": {
+   "type": "prop",
+   "name": "店裡的手機",
+   "no_image": true,
+   "desc": "a plain matte black smartphone with no logo, lying face up on the counter.",
+   "zh": "素面霧黑手機，沒有商標，正面朝上放在櫃檯。"
+  },
+  "SHOP": {
+   "type": "scene",
+   "name": "打烊後的小店",
+   "desc": "a small neighborhood shop after closing time, a long worn wooden counter across the frame, shelves with plain unlabelled boxes behind it, one warm pendant lamp above the counter, the rest of the room dim, dark street outside the window, no signs.",
+   "zh": "打烊後的小店，一張長的舊木櫃檯，後面架上是沒有字的素面盒子，櫃檯上方一盞暖色吊燈，其他地方暗，窗外是晚上的街。沒有招牌。"
+  }
+ },
+ "images": [
+  {
+   "id": "MING",
+   "title": "阿明三視圖",
+   "ratio": "16:9",
+   "refs": [],
+   "prompt": "Character turnaround sheet of one original person, not based on any real individual. Three full-body views side by side on a plain light grey studio background: front view on the left, left side view in the middle, back view on the right. The person is [[MING]]. Identical face, hair, body and clothes in all three views. Standing straight, arms relaxed, empty hands, lips closed, neutral face, looking straight ahead. Real unretouched photo look: visible pores, slightly uneven skin tone, a few loose hairs. Even soft studio light. 50mm lens, eye level, full figure from head to shoes. Plain background with no text, no labels and no logos.",
+   "zh": "阿明的三視圖：左邊正面、中間側面、右邊背面，全身，淺灰背景。站直、手放鬆、嘴巴閉著、沒有表情。真實膚質，不磨皮。"
+  },
+  {
+   "id": "YUN",
+   "title": "小芸三視圖",
+   "ratio": "16:9",
+   "refs": [],
+   "prompt": "Character turnaround sheet of one original person, not based on any real individual. Three full-body views side by side on a plain light grey studio background: front view on the left, left side view in the middle, back view on the right. The person is [[YUN]]. Identical face, hair, body and clothes in all three views. Standing straight, arms relaxed, empty hands, lips closed, neutral face, looking straight ahead. Real unretouched photo look: visible pores, slightly uneven skin tone, a few loose hairs. Even soft studio light. 50mm lens, eye level, full figure from head to shoes. Plain background with no text, no labels and no logos.",
+   "zh": "小芸的三視圖：左邊正面、中間側面、右邊背面，全身，淺灰背景。站直、手放鬆、嘴巴閉著、沒有表情。真實膚質，不磨皮。"
+  },
+  {
+   "id": "SHOP",
+   "title": "打烊小店場景圖",
+   "ratio": "9:16",
+   "refs": [],
+   "prompt": "Empty location photo for a film scene, vertical 9:16, no people. [[SHOP]]. 35mm lens, f/2.8, eye level, the counter runs across the lower third. Real location photo, warm lamp light against a dim room. No text, no logos.",
+   "zh": "沒有人的小店空景，櫃檯在下三分之一，只有一盞暖燈。"
+  }
+ ],
+ "clips": [
+  {
+   "id": "A1",
+   "title": "已經在吵",
+   "seconds": 5,
+   "use_seconds": 4,
+   "uses": [
+    "YUN",
+    "MING",
+    "PHONE",
+    "SHOP"
+   ],
+   "start": "In <SHOP>, <YUN> stands behind the left end of the counter and <MING> behind the right end, one step apart, turned toward each other. <PHONE> lies on the counter between them.",
+   "action": "They are already in the middle of an argument. She asks him a question and he answers at once, without stepping closer.",
+   "expression": "Both keep their voices low. Her gaze stays fixed on him and her chin is slightly lowered. He looks at her, then down at the counter. When each one speaks, the lips part only slightly and the jaw moves very little. The listener's mouth stays closed.",
+   "lens": "50mm lens at f/2, natural perspective",
+   "framing": "Medium two-shot at eye level, both seen from the waist up.",
+   "move": "handheld",
+   "light": "One warm pendant lamp above the counter lights their faces from above, the room behind is dim.",
+   "sound": "Dialogue language: Mandarin Chinese with a Taiwanese accent. <YUN> says in a low, tight woman's voice: {你又加廣告費？} <MING> answers in a low, quick man's voice: {不加，誰看得到我們？} Quiet room tone. No background music, no subtitles.",
+   "end": "He has finished speaking and looks down at the counter. She is still looking at him. Both stand still.",
+   "keep": "Exactly two people, one man and one woman. They keep their own clothes, voices and positions. Normal human eyes. Their hands stay to themselves.",
+   "zh": "打烊後的小店，兩個合夥人隔著櫃檯，已經吵到一半。小芸壓低聲音問「你又加廣告費？」，阿明馬上回「不加，誰看得到我們？」。兩個人聲音都壓著，嘴巴張開幅度小，沒有靠近、沒有動手。輕微手持感。",
+   "link": "第一格就在吵，不拍進門。阿明講完，切到小芸的臉。",
+   "caption": "「為什麼廣告都沒有效？」加對白字幕"
+  },
+  {
+   "id": "A2",
+   "title": "最僵的一句",
+   "seconds": 5,
+   "use_seconds": 3.5,
+   "uses": [
+    "YUN",
+    "MING",
+    "SHOP"
+   ],
+   "start": "In <SHOP>, close-up of <YUN> across the counter. The blurred shoulder of <MING> is in the near right foreground.",
+   "action": "She holds his look for a moment, then says one quiet line. He does not answer.",
+   "expression": "She does not blink at first. Her jaw is set and she breathes in once through her nose. When she speaks, her lips part only slightly and her voice stays low. After the line her lips press together and her eyes drop toward the counter.",
+   "lens": "85mm portrait lens at f/1.8, soft background blur",
+   "framing": "Over-the-shoulder close-up at her eye level.",
+   "move": "push-in",
+   "move_note": "toward her face, covering a very short distance",
+   "light": "Warm lamp light from above and slightly left, half of her face in soft shadow.",
+   "sound": "Dialogue language: Mandarin Chinese with a Taiwanese accent. <YUN> says in a low, steady voice: {看得到啊。那來問的人呢？} Then silence. Quiet room tone. No background music, no subtitles.",
+   "end": "Her lips are closed and her eyes are lowered toward the counter.",
+   "keep": "Exactly two people, one man and one woman. They keep their own clothes, voices and positions. Normal human eyes. Their hands stay to themselves.",
+   "zh": "小芸的臉部特寫，前景是阿明模糊的肩膀。她先盯著他不說話，鼻子吸一口氣，小聲說「看得到啊。那來問的人呢？」。說完抿嘴，眼睛往下看櫃檯。鏡頭很慢地推近。",
+   "link": "她往下看的視線，接到 A3 櫃檯上的手機。",
+   "caption": "只上對白字幕"
+  },
+  {
+   "id": "A3",
+   "title": "手機亮了，沒人動",
+   "seconds": 5,
+   "use_seconds": 3.5,
+   "uses": [
+    "YUN",
+    "MING",
+    "PHONE",
+    "SHOP"
+   ],
+   "start": "In <SHOP>, a low view along the counter. <PHONE> is sharp in the foreground. <YUN> on the left and <MING> on the right stand behind it, a little softer but with readable eyes.",
+   "action": "The phone lights up with a new message right away. Both look down at it. Neither of them moves to pick it up.",
+   "expression": "Their eyes go to the phone at the same time, then up to each other. Their shoulders stay stiff and their hands stay flat on the counter. When each one speaks, the lips part only slightly and the jaw barely moves.",
+   "lens": "35mm lens at f/2.8",
+   "framing": "Low angle from just above counter height, the phone large in the lower third, the two people from the chest up.",
+   "move": "locked",
+   "light": "The warm pendant lamp from above, plus a small cold glow from the phone on the counter.",
+   "sound": "One short phone chime. Dialogue language: Mandarin Chinese with a Taiwanese accent. <MING> says quietly: {你回。} <YUN> says quietly: {你回。} Then silence. No background music, no subtitles.",
+   "end": "The phone is still glowing on the counter. Both are looking at each other and nobody has touched it.",
+   "keep": "Exactly two people, one man and one woman. They keep their own clothes, voices and positions. Normal human eyes. Their hands stay to themselves. The phone screen is too small and soft to read.",
+   "zh": "從櫃檯高度往前拍，手機在最前面，兩個人站在後面。手機亮了，兩個人同時看手機，再看對方，手都放在櫃檯上沒有動。阿明小聲說「你回。」，小芸也說「你回。」，沒有人拿起來。鏡頭固定不動。",
+   "link": "停在沒人拿手機的那一格，硬切到真人口播。",
+   "caption": "手機上方跳訊息「請問多少錢？」"
+  }
+ ]
+}

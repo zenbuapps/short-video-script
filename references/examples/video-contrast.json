@@ -1,0 +1,255 @@
+{
+ "title": "沙灘結冰",
+ "demo": true,
+ "opening": "contrast",
+ "preview": true,
+ "model": {
+  "name": "Seedance 2.5",
+  "id": "seedance_2_5",
+  "min_seconds": 4,
+  "whole_seconds": true
+ },
+ "conclusion": {
+  "status": "open",
+  "note": "三個方向給使用者選，還沒定"
+ },
+ "elements": {
+  "BOSS": {
+   "type": "person",
+   "name": "小店老闆",
+   "desc": "a Taiwanese man in his early forties, lean build, short black hair with a little grey at the temples, light stubble, wearing a plain white crew-neck T-shirt, a rust-orange canvas bib apron, dark navy trousers and brown leather sandals.",
+   "zh": "四十出頭的台灣男性，偏瘦，短黑髮、鬢角有一點白，一點鬍渣。白色圓領 T 恤、磚橘色連身帆布圍裙、深藍長褲、棕色皮涼鞋。"
+  },
+  "PHONE": {
+   "type": "prop",
+   "name": "手機",
+   "no_image": true,
+   "desc": "a plain matte black smartphone with no logo and no case.",
+   "zh": "素面霧黑手機，沒有商標、沒有殼。"
+  },
+  "CHAIR": {
+   "type": "prop",
+   "name": "躺椅",
+   "no_image": true,
+   "desc": "a low wooden beach lounger with an off-white canvas seat and a half-raised backrest.",
+   "zh": "低的木頭沙灘椅，米白帆布，椅背半立。"
+  },
+  "BEACH": {
+   "type": "scene",
+   "name": "沙灘",
+   "desc": "a quiet, wide sandy beach on a clear summer afternoon, pale dry sand, calm turquoise sea, a straight horizon in the upper third, one closed off-white parasol standing on the right, no buildings, no signs.",
+   "zh": "晴朗夏天下午的安靜沙灘，淺色乾沙、平靜的藍綠色海，地平線在上三分之一，右邊一支收起來的米白陽傘。沒有建築和招牌。"
+  },
+  "STORM": {
+   "type": "scene",
+   "name": "暴風雪沙灘",
+   "desc": "a wide beach frozen by a blizzard, the sand buried under smooth snow and glassy ice, the sea turned into grey-blue ice plates, a straight horizon in the upper third, one closed parasol coated in ice standing on the right, a dim blue-grey sky, snow blowing from left to right, no buildings, no signs.",
+   "zh": "被暴風雪凍住的沙灘，沙子被雪和冰蓋住，海結成灰藍色的冰板，地平線在上三分之一，右邊一支結冰的陽傘，天色灰藍，雪從左往右吹。沒有建築和招牌。"
+  }
+ },
+ "images": [
+  {
+   "id": "BOSS",
+   "title": "老闆三視圖",
+   "ratio": "16:9",
+   "refs": [],
+   "prompt": "Character turnaround sheet of one original person, not based on any real individual. Three full-body views side by side on a plain light grey studio background: front view on the left, left side view in the middle, back view on the right. The person is [[BOSS]]. Identical face, hair, body and clothes in all three views. Standing straight, arms relaxed, empty hands, lips closed, neutral face, looking straight ahead. Real unretouched photo look: visible pores, slightly uneven skin tone, a few loose hairs. Even soft studio light. 50mm lens, eye level, full figure from head to shoes. Plain background with no text, no labels and no logos.",
+   "zh": "老闆的三視圖：左邊正面、中間側面、右邊背面，全身，淺灰背景。站直、手放鬆、嘴巴閉著、沒有表情。真實膚質，不磨皮。"
+  },
+  {
+   "id": "BEACH",
+   "title": "沙灘場景圖",
+   "ratio": "9:16",
+   "refs": [],
+   "prompt": "Empty location photo for a film scene, vertical 9:16, no people and no furniture. [[BEACH]]. Warm sunlight from the upper right, soft short shadows. 24mm wide-angle lens, f/4, camera at chest height of a standing person, angled slightly downward, the lower half of the frame is open sand. Real location photo, natural colors. No text, no logos.",
+   "zh": "沒有人的沙灘空景，下半部留空沙地，之後放躺椅和人。陽光從右上方來。"
+  },
+  {
+   "id": "STORM",
+   "title": "暴風雪沙灘場景圖",
+   "ratio": "9:16",
+   "refs": [
+    "BEACH 沙灘場景圖"
+   ],
+   "prompt": "Edit @Image 1. Keep its exact camera position, horizon line and parasol position. Change only the weather and surfaces, so the place becomes [[STORM]]. No people and no furniture. Flat cold light from the overcast sky, no direct sun. 24mm wide-angle lens, f/4, camera at chest height of a standing person, angled slightly downward. Real location photo. No text, no logos.",
+   "zh": "用沙灘圖改：相機位置、地平線、陽傘都不動，只換天氣和地面。這樣硬切才會像同一個地方。"
+  },
+  {
+   "id": "F1",
+   "title": "起始畫面：老闆在沙灘",
+   "ratio": "9:16",
+   "refs": [
+    "BOSS 老闆三視圖",
+    "BEACH 沙灘場景圖"
+   ],
+   "prompt": "Film still, vertical 9:16. @Image 1 defines the person: [[BOSS]]. @Image 2 defines the place: [[BEACH]]. He lies back on [[CHAIR]], in the lower middle of the frame, body angled slightly toward the camera, holding [[PHONE]] at chest height in his right hand with the screen facing him. Lips closed, mouth level, eyes on the phone. Warm sunlight from the upper right. 24mm wide-angle lens, f/4, medium-wide shot from a three-quarter front angle beside the lounger, about two meters away, slightly above his eye level, his face clear in the middle of the frame. Real unretouched photo look: visible pores, slightly uneven skin tone, a few loose hairs. No text, no logos.",
+   "zh": "老闆半躺在沙灘椅上，右手拿手機在胸前，螢幕朝自己。嘴巴閉著，看手機。"
+  },
+  {
+   "id": "F2",
+   "title": "起始畫面：老闆結冰",
+   "ratio": "9:16",
+   "refs": [
+    "F1 老闆在沙灘",
+    "STORM 暴風雪沙灘場景圖"
+   ],
+   "prompt": "Edit @Image 1 so the place becomes @Image 2: [[STORM]]. Keep the exact framing, pose, lounger position and phone position of @Image 1. The person is [[BOSS]]. He holds his pose, covered by a thin clear layer of ice, with white frost on his hair, brows, stubble and apron. His skin is pale but healthy, with no injury. Lips closed, mouth level, eyes open and looking at the phone. Flat cold light. 24mm wide-angle lens, f/4, medium-wide shot from a three-quarter front angle beside the lounger, about two meters away, slightly above his eye level, his face clear in the middle of the frame. No text, no logos.",
+   "zh": "用 F1 改：姿勢、椅子、手機位置、構圖都不動，只把場景換成暴風雪，身上多一層薄冰和白霜。沒有受傷的樣子。"
+  },
+  {
+   "id": "F3",
+   "title": "起始畫面：結冰的臉",
+   "ratio": "9:16",
+   "refs": [
+    "BOSS 老闆三視圖",
+    "F2 老闆結冰"
+   ],
+   "prompt": "Film still, vertical 9:16, close-up of the face and shoulders of the person in @Image 1: [[BOSS]]. Use @Image 2 for the frost, the ice and the cold light. The place behind him, far out of focus: [[STORM]]. White frost on his hair, brows and stubble, a thin clear layer of ice on his shoulders. The top edge of [[PHONE]] is visible at the bottom of the frame. Lips closed, mouth level, eyes lowered to the phone. 85mm portrait lens at f/2, eye level. Real unretouched photo look: visible pores, slightly uneven skin tone, a few loose hairs. No text, no logos.",
+   "zh": "結冰的臉部特寫，背景全糊。眉毛、頭髮、鬍渣有霜，眼睛往下看手機，嘴巴閉著。"
+  },
+  {
+   "id": "F4",
+   "title": "起始畫面：融化後",
+   "ratio": "9:16",
+   "refs": [
+    "BOSS 老闆三視圖",
+    "F1 老闆在沙灘"
+   ],
+   "prompt": "Film still, vertical 9:16, medium close-up from the chest up of the person in @Image 1: [[BOSS]]. Use @Image 2 for the place and the sunlight: [[BEACH]]. His hair and T-shirt are wet, small water drops on his forehead and apron. He sits up on [[CHAIR]], holding [[PHONE]] in his right hand with the screen facing him. Lips closed, mouth level, eyes on the phone. Warm sunlight from the upper right. 50mm lens at f/2, eye level. Real unretouched photo look: visible pores, slightly uneven skin tone, a few loose hairs. No text, no logos.",
+   "zh": "融化後坐起來，頭髮和衣服是濕的，額頭有水珠，看著手機。"
+  }
+ ],
+ "clips": [
+  {
+   "id": "C1",
+   "title": "回了價錢",
+   "seconds": 4,
+   "use_seconds": 3.5,
+   "uses": [
+    "BOSS",
+    "PHONE",
+    "CHAIR",
+    "BEACH"
+   ],
+   "start_image": "F1",
+   "start": "<BOSS> lies back on <CHAIR> on <BEACH>, holding <PHONE> at chest height in his right hand, screen facing him.",
+   "action": "He reads a message, types a very short reply with his right thumb and taps the screen once to send it.",
+   "expression": "His eyes move across the screen. His brows lift slightly for a moment and settle again. His lips stay closed and level, jaw relaxed. After the tap he breathes out softly through his nose.",
+   "lens": "24mm wide-angle lens, f/4, the beach fills the frame",
+   "framing": "Medium-wide shot from a three-quarter front angle beside the lounger, about two meters away, slightly above his eye level. His face is clear in the middle of the frame.",
+   "move": "locked",
+   "light": "Warm afternoon sun from the upper right, soft short shadows on the sand.",
+   "sound": "Soft waves and a light breeze, one short phone chime at the start, one quiet tap. No dialogue. No background music, no subtitles.",
+   "end": "He is still lying back, phone at chest height, eyes resting on the screen, waiting.",
+   "keep": "Exactly one person in the frame. Normal human eyes. Natural hands. The face, hair, T-shirt and apron stay unchanged from the first frame to the last. The phone screen faces away from the camera.",
+   "zh": "陽光沙灘，老闆半躺著看手機。眼睛掃過訊息，眉毛輕輕抬一下就放下，嘴巴一直閉著。用拇指打一個很短的回覆，按一下送出，鼻子輕輕吐一口氣，等回覆。鏡頭固定不動。",
+   "link": "最後停在等回覆的姿勢，直接硬切到 C2，不要淡入淡出。兩段同一個角度，差別才明顯。",
+   "caption": "0–2 秒「有人看廣告來問價了！」，旁邊跳訊息「請問多少錢？」；送出時跳「1200」"
+  },
+  {
+   "id": "C2",
+   "title": "整片結冰",
+   "seconds": 4,
+   "use_seconds": 3,
+   "uses": [
+    "BOSS",
+    "PHONE",
+    "CHAIR",
+    "STORM"
+   ],
+   "start_image": "F2",
+   "start": "On <STORM>, <BOSS> lies on <CHAIR> covered by a thin clear layer of ice, white frost on his hair, brows and apron, <PHONE> held at chest height in his right hand, his eyes on the phone.",
+   "action": "Wind drives snow across the frame. His body stays completely still. Only his eyes move, slowly, from the phone to the camera.",
+   "expression": "His face is neutral and still. His lips stay closed and level, jaw still. His eyes shift to the lens, he blinks once, slowly, and holds the look.",
+   "lens": "24mm wide-angle lens, f/4, the frozen beach fills the frame",
+   "framing": "Medium-wide shot from a three-quarter front angle beside the lounger, about two meters away, slightly above his eye level. His face is clear in the middle of the frame.",
+   "move": "locked",
+   "light": "Flat, cold blue-grey light from an overcast sky, no direct sun.",
+   "sound": "Strong cold wind, faint creaking of ice. No dialogue. No background music, no subtitles.",
+   "end": "He is still frozen in place, eyes on the camera, snow blowing from left to right.",
+   "keep": "Exactly one person in the frame. Normal human eyes. Natural hands. The face, hair, T-shirt and apron stay unchanged from the first frame to the last. He looks cold but unharmed. The phone screen faces away from the camera.",
+   "zh": "同一片沙灘變成暴風雪。老闆維持看手機的姿勢，身上一層薄冰。風雪吹過去，他全身不動，只有眼睛慢慢從手機轉向鏡頭，眨一下，停住。鏡頭固定不動。",
+   "link": "從 C1 硬切進來，第一格就是結冰。眼睛停住後切到 C3 的臉。",
+   "caption": "結冰那一格跳大字「已讀」"
+  },
+  {
+   "id": "C3",
+   "title": "哈囉？",
+   "seconds": 4,
+   "use_seconds": 3.5,
+   "uses": [
+    "BOSS",
+    "PHONE",
+    "STORM"
+   ],
+   "start_image": "F3",
+   "start": "Close-up of <BOSS> on <STORM>, the background far out of focus. White frost on his hair, brows and stubble. The top edge of <PHONE>, held in his right hand, is at the bottom of the frame. His eyes are lowered to it.",
+   "action": "He waits for a moment, then says one short, quiet line to the phone.",
+   "expression": "His eyes stay on the phone and his brows draw together very slightly. When he speaks, his lips part only slightly and his jaw barely moves. A thin breath of white vapor comes out, then his lips close again.",
+   "lens": "85mm portrait lens at f/2, soft background blur",
+   "framing": "Close-up of the face and shoulders at eye level.",
+   "move": "push-in",
+   "move_note": "toward his eyes, covering a very short distance",
+   "light": "Flat, cold blue-grey daylight, a soft highlight along one cheek.",
+   "sound": "Low wind. Dialogue language: Mandarin Chinese with a Taiwanese accent. <BOSS> says in a low, slightly shivering voice: {哈……哈囉？} No background music, no subtitles.",
+   "end": "His lips are closed and his eyes are still on the phone, waiting.",
+   "keep": "Exactly one person in the frame. Normal human eyes. Natural hands. The face, hair, T-shirt and apron stay unchanged from the first frame to the last.",
+   "zh": "結冰的臉部特寫，背景全糊。他先看著手機等一下，眉頭很輕地皺起來，小小聲說「哈……哈囉？」。嘴巴只張開一點點，下巴幾乎不動，吐一點白氣，然後閉上，繼續等。鏡頭很慢、很短地推近眼睛。",
+   "link": "接在 C2 後面。說完停半秒，硬切到真人口播的第一句。",
+   "caption": "只上對白字幕「哈……哈囉？」"
+  },
+  {
+   "id": "M1",
+   "title": "冰裂開",
+   "seconds": 5,
+   "use_seconds": 3.5,
+   "uses": [
+    "BOSS",
+    "PHONE",
+    "CHAIR",
+    "STORM"
+   ],
+   "start_image": "F2",
+   "end_image": "F1",
+   "start": "On <STORM>, <BOSS> lies on <CHAIR> covered by a thin clear layer of ice, <PHONE> held at chest height in his right hand.",
+   "action": "A soft glow from the phone lights his chin. A crack runs up the ice from his right hand, the ice falls away in small pieces, and warm sunlight spreads in from the right. The snow melts into pale sand and the grey ice on the sea turns back into calm blue water. The parasol stays in place.",
+   "expression": "His eyes stay on the phone and narrow slightly at the glow. His lips stay closed. As the ice falls, his shoulders drop a little and his chest rises with one slow breath.",
+   "lens": "24mm wide-angle lens, f/4, the beach fills the frame",
+   "framing": "Medium-wide shot from a three-quarter front angle beside the lounger, about two meters away, slightly above his eye level. His face is clear in the middle of the frame.",
+   "move": "locked",
+   "light": "Changes once, from flat cold blue-grey light to warm afternoon sun from the upper right.",
+   "sound": "One short phone chime, ice cracking, the wind fading into soft waves. No dialogue. No background music, no subtitles.",
+   "end": "A clear summer afternoon on a pale sandy beach with a calm turquoise sea. He lies back on the lounger, free of ice, phone at chest height, eyes on the screen.",
+   "keep": "Exactly one person in the frame. Normal human eyes. Natural hands. The face, hair, T-shirt and apron stay unchanged from the first frame to the last. <STORM> defines only the opening of the shot, the last frame is free of snow. The ice falls away gently and he is unharmed. The phone screen faces away from the camera.",
+   "zh": "還是結冰的老闆。手機亮了一下，光照到下巴。冰從右手開始裂，小塊小塊掉下來，陽光從右邊照進來，雪融回沙灘，海也化開，陽傘位置不動。他眼睛看著手機，被光照到微微瞇一下，肩膀放鬆，慢慢吸一口氣。鏡頭固定不動。",
+   "link": "接在真人口播講完做法之後，硬切進來。最後一格回到 C1 的沙灘，切到 M2。",
+   "caption": "手機亮的時候跳訊息，內容等結論選定再寫"
+  },
+  {
+   "id": "M2",
+   "title": "喘一口氣",
+   "seconds": 4,
+   "use_seconds": 2.5,
+   "uses": [
+    "BOSS",
+    "PHONE",
+    "CHAIR",
+    "BEACH"
+   ],
+   "start_image": "F4",
+   "start": "Medium close-up of <BOSS> sitting up on <CHAIR> on <BEACH>, hair and T-shirt wet, small water drops on his forehead, <PHONE> in his right hand, screen facing him.",
+   "action": "He reads the new message and starts typing a reply with his thumb.",
+   "expression": "His eyes move across the screen and stop. He breathes out slowly and his shoulders drop. One corner of his mouth lifts a few millimeters and settles, lips closed.",
+   "lens": "50mm lens at f/2, natural perspective",
+   "framing": "Medium close-up from the chest up at eye level.",
+   "move": "handheld",
+   "light": "Warm afternoon sun from the upper right, a thin bright edge on his wet hair.",
+   "sound": "Soft waves, small taps of typing. No dialogue. No background music, no subtitles.",
+   "end": "He is still typing, eyes on the phone, shoulders relaxed.",
+   "keep": "Exactly one person in the frame. Normal human eyes. Natural hands. The face, hair, T-shirt and apron stay unchanged from the first frame to the last. The phone screen faces away from the camera.",
+   "zh": "融化後坐起來，頭髮是濕的。他看完新訊息，慢慢吐一口氣，肩膀放下來，一邊嘴角只動幾公釐就收回去，開始打字。輕微手持感。",
+   "link": "接在 M1 後面，切回真人講最後一句。",
+   "caption": "不放字，留給真人的最後一句"
+  }
+ ]
+}
